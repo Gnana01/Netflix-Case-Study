@@ -1,0 +1,8 @@
+# dirs
+/.ipynb_checkpoints
+
+#pdfs
+*.pdf
+
+#datasets
+Saved_data.csv
